@@ -1,0 +1,7 @@
+component,size_MB
+FP32 encoder,24.799761
+FP32 decoder,16.565728
+FP16 encoder,12.608715
+FP16 decoder,8.544843
+Dynamic INT8 encoder,6.744345
+Dynamic INT8 decoder,4.922502
